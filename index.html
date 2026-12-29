@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Pontus &amp; Trebizond</title>
+<meta name="description" content="An atlas of the Pontic Greeks from 756 BC to the exchange of 1923, with parallel-text editions of Michael Panaretos, Bessarion, and Jakob Philipp Fallmerayer.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pontus &amp; Trebizond">
+<meta property="og:description" content="2,700 Years of Pontic Greek History, Michael Panaretos, Bessarion, and Fallmerayer.">
+<meta property="og:url" content="https://iosiflazaridis.github.io/pontus-trebizond/">
+<meta property="og:image" content="https://iosiflazaridis.github.io/pontus-trebizond/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pontus &amp; Trebizond">
+<meta name="twitter:description" content="2,700 Years of Pontic Greek History, Michael Panaretos, Bessarion, and Fallmerayer.">
+<meta name="twitter:image" content="https://iosiflazaridis.github.io/pontus-trebizond/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2313171d'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='%23e0b43a'/%3E%3Ccircle cx='16' cy='16' r='10.5' fill='none' stroke='%23eceee9' stroke-width='1.5' stroke-dasharray='3 3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Condensed:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<script>
+  try {
+    var t = localStorage.getItem('pt-theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+</script>
+<style>
+:root {
+  --bg: #eceee9;
+  --paper: #f7f7f3;
+  --book-well: #e5e4dc;
+  --ink: #1b2230;
+  --ink-2: #464e5c;
+  --muted: #6b727d;
+  --rule: #d0d4cc;
+  --chip: #e2e6df;
+  --hover: #ffffff;
+  --shadow: rgba(27, 34, 48, 0.11);
+  --book-shadow: 0 2px 5px rgba(27, 34, 48, 0.12), 0 12px 26px rgba(27, 34, 48, 0.16);
+  --focus: #2a78d6;
+  --accent: #7a2e25;
+  --display: "Marcellus", Georgia, "Times New Roman", serif;
+  --body: "Gentium Book Plus", Georgia, "Times New Roman", serif;
+  --ui: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #13171d;
+    --paper: #1a2028;
+    --book-well: #151a22;
+    --ink: #e8eae5;
+    --ink-2: #c4c9d0;
+    --muted: #8f97a1;
+    --rule: #2d343e;
+    --chip: #252c36;
+    --hover: #202733;
+    --shadow: rgba(0, 0, 0, 0.42);
+    --book-shadow: 0 4px 12px rgba(0, 0, 0, 0.45), 0 14px 30px rgba(0, 0, 0, 0.52);
+    --focus: #5ea1ec;
+    --accent: #d9907f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #13171d;
+  --paper: #1a2028;
+  --book-well: #151a22;
+  --ink: #e8eae5;
+  --ink-2: #c4c9d0;
+  --muted: #8f97a1;
+  --rule: #2d343e;
+  --chip: #252c36;
+  --hover: #202733;
+  --shadow: rgba(0, 0, 0, 0.42);
+  --book-shadow: 0 4px 12px rgba(0, 0, 0, 0.45), 0 14px 30px rgba(0, 0, 0, 0.52);
+  --focus: #5ea1ec;
+  --accent: #d9907f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.56;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 400;
+  text-wrap: balance;
+  margin: 0;
+  letter-spacing: 0.005em;
+}
+p { margin: 0; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px 64px; }
+
+/* header */
+header.top {
+  padding: 40px 0 24px;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px 24px;
+  align-items: start;
+}
+.eyebrow {
+  font-family: var(--ui);
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.gk {
+  font-family: var(--body);
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 19px;
+  color: var(--ink-2);
+}
+header.top h1 {
+  font-size: clamp(38px, 5.6vw, 64px);
+  line-height: 1.03;
+  margin-top: 8px;
+}
+.theme {
+  font-family: var(--ui);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: var(--ink-2);
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 6px 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.theme:hover { background: var(--chip); color: var(--ink); }
+
+/* featured main Pontus atlas */
+section.atlas {
+  padding-top: 28px;
+}
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px var(--shadow);
+  transition: border-color .16s, box-shadow .16s, transform .16s, background .16s;
+}
+.hero-card:hover {
+  border-color: var(--muted);
+  box-shadow: 0 14px 36px var(--shadow);
+  transform: translateY(-2px);
+  background: var(--hover);
+}
+.hero-pic {
+  aspect-ratio: 16 / 9;
+  background: #eceee9;
+  border-bottom: 1px solid var(--rule);
+  overflow: hidden;
+}
+.hero-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.hero-body {
+  padding: 20px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hero-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 20px;
+}
+.hero-body h2 {
+  font-size: clamp(26px, 3.2vw, 36px);
+  line-height: 1.12;
+}
+.hero-body .meta {
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.hero-body p.blurb {
+  font-size: 17px;
+  line-height: 1.54;
+  color: var(--ink-2);
+  max-width: 960px;
+}
+.hero-body .foot {
+  padding-top: 6px;
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  justify-content: flex-end;
+}
+.hero-body .foot .go {
+  color: var(--ink-2);
+  font-weight: 500;
+}
+.hero-card:hover .hero-body .foot .go {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* three translated works */
+section.texts {
+  padding-top: 44px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.book-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color .16s, box-shadow .16s, transform .16s, background .16s;
+}
+.book-card:hover {
+  border-color: var(--muted);
+  box-shadow: 0 8px 24px var(--shadow);
+  transform: translateY(-2px);
+  background: var(--hover);
+}
+.book-well {
+  padding: 22px 24px;
+  background: var(--book-well);
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  place-items: center;
+}
+.book-well img {
+  display: block;
+  width: min(260px, 100%);
+  height: auto;
+  aspect-ratio: 1000 / 1294;
+  object-fit: contain;
+  border-radius: 2px;
+  box-shadow: var(--book-shadow);
+}
+.book-body {
+  padding: 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+.book-body .orig {
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+.book-body h3 {
+  font-size: 22px;
+  line-height: 1.18;
+}
+.book-body .sub {
+  font-style: italic;
+  font-size: 15.5px;
+  color: var(--accent);
+  line-height: 1.4;
+}
+.book-body p.blurb {
+  font-size: 15.5px;
+  line-height: 1.48;
+  color: var(--ink-2);
+  margin-top: 3px;
+}
+.book-body .foot {
+  margin-top: auto;
+  padding-top: 10px;
+  font-family: var(--ui);
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.book-body .foot .go {
+  color: var(--ink-2);
+  white-space: nowrap;
+  font-weight: 500;
+}
+.book-card:hover .book-body .foot .go {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+footer.bottom {
+  margin-top: 52px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--ui);
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: space-between;
+}
+footer.bottom a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+footer.bottom a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 980px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 660px) {
+  .wrap { padding: 0 15px 44px; }
+  header.top { padding: 26px 0 18px; }
+  .hero-body { padding: 16px 17px 18px; }
+  .grid { grid-template-columns: 1fr; gap: 18px; }
+  section.texts { padding-top: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-card, .book-card { transition: none; }
+  .hero-card:hover, .book-card:hover { transform: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow"><span class="gk">Πόντος · Τραπεζοῦς</span><span>756 BC to 1923</span></div>
+      <h1>Pontus &amp; Trebizond</h1>
+    </div>
+    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+  </header>
+
+  <main>
+    <section class="atlas" id="atlas">
+      <a class="hero-card" href="https://iosiflazaridis.github.io/pontic-greek-history/">
+        <div class="hero-pic">
+          <img src="thumb/pontic-greek-history.jpg" alt="2,700 years of Pontic Greek history in six maps, 756 BC to 1923" width="3200" height="1800" loading="eager" decoding="async">
+        </div>
+        <div class="hero-body">
+          <div class="hero-head">
+            <h2>The Pontic Greeks and their land</h2>
+            <span class="meta">756 BC to 1923</span>
+          </div>
+          <p class="blurb">For 2,700 years Greeks lived on the southern shore of the Black Sea, from the founding of Trapezous by Sinope (by tradition in 756 BC) to the exchange of populations in 1923. This atlas maps their towns and villages as they were before 1923 and the peoples who lived beside them, and tells their history in twelve chapters.</p>
+          <div class="foot"><span class="go">Open →</span></div>
+        </div>
+      </a>
+    </section>
+
+    <section class="texts" id="texts">
+      <div class="grid">
+        <a class="book-card" href="https://iosiflazaridis.github.io/panaretos-chronicle/">
+          <div class="book-well">
+            <img src="thumb/panaretos-chronicle.jpg" alt="Title page: Μιχαὴλ Παναρέτου, Περὶ τῶν τῆς Τραπεζοῦντος βασιλέων. Michael Panaretos, On the Emperors of Trebizond." width="1000" height="1294" loading="lazy" decoding="async">
+          </div>
+          <div class="book-body">
+            <p class="orig" lang="grc">Μιχαὴλ Παναρέτου, Περὶ τῶν τῆς Τραπεζοῦντος βασιλέων</p>
+            <h3>Michael Panaretos, On the Emperors of Trebizond</h3>
+            <p class="sub">The Greek text and an English translation, side by side</p>
+            <p class="blurb">Michael Panaretos, protosebastos and protonotarios at the court of Trebizond, wrote this short chronicle of the Grand Komnenoi: when and how long each emperor reigned, from Alexios I’s taking of the city in April 1204. For the reign of Alexios III (1349–1390) he writes as one who took part: wars with the Turkmen emirs, the Genoese and the Venetians, plague, eclipses, royal marriages, and his own embassy to Constantinople in 1363. The entries end in 1426. The chronicle survives in a single manuscript and is the main source for the history of the empire.</p>
+            <div class="foot"><span>22 pages · 0.4 MB</span><span class="go">Open →</span></div>
+          </div>
+        </a>
+
+        <a class="book-card" href="https://iosiflazaridis.github.io/bessarion-encomium/">
+          <div class="book-well">
+            <img src="thumb/bessarion-encomium.jpg" alt="Title page: Βησσαρίωνος Ἐγκώμιον εἰς Τραπεζοῦντα. Bessarion, Encomium on Trebizond." width="1000" height="1294" loading="lazy" decoding="async">
+          </div>
+          <div class="book-body">
+            <p class="orig" lang="grc">Βησσαρίωνος Ἐγκώμιον εἰς Τραπεζοῦντα</p>
+            <h3>Bessarion, Encomium on Trebizond</h3>
+            <p class="sub">The Greek text and an English translation, side by side</p>
+            <p class="blurb">Bessarion (c. 1403–1472), born at Trebizond and later a cardinal of the Roman Church, wrote this speech in praise of his native city, probably in 1436–37. It describes the land and its place on the Black Sea, the city’s descent from Miletus and Sinope, the enemies it outlasted, and the city of his day: its walls and suburbs, its market and harbour, the palace and the citizens’ training in arms.</p>
+            <div class="foot"><span>57 pages · 0.8 MB</span><span class="go">Open →</span></div>
+          </div>
+        </a>
+
+        <a class="book-card" href="https://iosiflazaridis.github.io/fallmerayer-trebizond/">
+          <div class="book-well">
+            <img src="thumb/fallmerayer-trebizond.jpg" alt="Title page: Jakob Philipp Fallmerayer, Geschichte des Kaiserthums von Trapezunt, München 1827. History of the Empire of Trebizond." width="1000" height="1294" loading="lazy" decoding="async">
+          </div>
+          <div class="book-body">
+            <p class="orig" lang="de">Jakob Philipp Fallmerayer, Geschichte des Kaiserthums von Trapezunt</p>
+            <h3>Fallmerayer, History of the Empire of Trebizond</h3>
+            <p class="sub">The German text of 1827 and an English translation, side by side, with all of Fallmerayer’s notes</p>
+            <p class="blurb">Jakob Philipp Fallmerayer (1790–1861), then professor of universal history at the Lyceum of Landshut, wrote this book as a prize essay for the Royal Danish Society of Sciences in Copenhagen, which crowned it. Published in Munich in 1827, it was the first book-length history of the Empire of Trebizond, from the Grand Komnenoi’s taking of the city in 1204 to its surrender to Mehmed II in 1461. It draws on the chronicle of Michael Panaretos and on Greek, Latin, Italian, Spanish, Arabic, Persian, Ottoman and Georgian sources, which Fallmerayer quotes in their own languages and scripts.</p>
+            <div class="foot"><span>271 pages · 5.2 MB</span><span class="go">Open →</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <span>Iosif Lazaridis</span>
+    <a href="https://github.com/iosiflazaridis" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('theme');
+  function isDark() {
+    var t = root.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function paint() { btn.textContent = isDark() ? 'Light' : 'Dark'; }
+  btn.addEventListener('click', function () {
+    var next = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('pt-theme', next); } catch (e) {}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
