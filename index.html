@@ -135,9 +135,20 @@ header.top h1 {
   line-height: 1.03;
   margin-top: 8px;
 }
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.back-home,
 .theme {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--ui);
   font-size: 13px;
+  line-height: 1.2;
   letter-spacing: 0.06em;
   color: var(--ink-2);
   background: transparent;
@@ -146,7 +157,9 @@ header.top h1 {
   padding: 6px 13px;
   cursor: pointer;
   white-space: nowrap;
+  text-decoration: none;
 }
+.back-home:hover,
 .theme:hover { background: var(--chip); color: var(--ink); }
 
 /* featured main Pontus atlas */
@@ -334,6 +347,11 @@ footer.bottom {
   gap: 8px 24px;
   justify-content: space-between;
 }
+footer.bottom .flinks {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
 footer.bottom a {
   color: var(--ink-2);
   text-decoration: none;
@@ -368,7 +386,10 @@ footer.bottom a:hover {
       <div class="eyebrow"><span class="gk">Πόντος · Τραπεζοῦς</span><span>756 BC to 1923</span></div>
       <h1>Pontus &amp; Trebizond</h1>
     </div>
-    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+    <div class="top-actions">
+      <a class="back-home" href="https://iosiflazaridis.github.io/mnemosyne/">← Mnemosyne</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+    </div>
   </header>
 
   <main>
@@ -434,7 +455,10 @@ footer.bottom a:hover {
 
   <footer class="bottom">
     <span>Iosif Lazaridis</span>
-    <a href="https://github.com/iosiflazaridis" target="_blank" rel="noopener">GitHub</a>
+    <div class="flinks">
+      <a href="https://iosiflazaridis.github.io/mnemosyne/">Mnemosyne</a>
+      <a href="https://github.com/iosiflazaridis" target="_blank" rel="noopener">GitHub</a>
+    </div>
   </footer>
 </div>
 
